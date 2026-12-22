@@ -1,6 +1,6 @@
 cask "shifttile" do
-  version "1.0.52"
-  sha256 "a6ddea1e86febacaa63b467dd9a7335b79e2cc10846873c40fcf0b2f3e8179d3"
+  version "1.0.53"
+  sha256 "fe4d8eb570b22fab1985d17f149319129a2f9c93362b738c3888c78757bcfd7c"
 
   url "https://github.com/ir77/homebrew-shifttile/releases/download/v#{version}/ShiftTile-v#{version}.dmg"
   name "ShiftTile"
