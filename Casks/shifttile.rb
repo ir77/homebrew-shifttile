@@ -1,10 +1,10 @@
 cask "shifttile" do
-  version "1.0.53"
-  sha256 "fe4d8eb570b22fab1985d17f149319129a2f9c93362b738c3888c78757bcfd7c"
+  version "1.0.55"
+  sha256 "9c7ed4ce125bc52a66cfbffcb517791b761a981f114fee85470f6a499be638d9"
 
   url "https://github.com/ir77/homebrew-shifttile/releases/download/v#{version}/ShiftTile-v#{version}.dmg"
   name "ShiftTile"
-  desc "Hybrid macOS window manager with manual snapping and adjacent auto-resizing"
+  desc "Hybrid window manager with manual snapping and adjacent auto-resizing"
   homepage "https://github.com/ir77/homebrew-shifttile"
 
   depends_on macos: :sonoma
